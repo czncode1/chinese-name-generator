@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中文取名神器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏮 中文取名神器 🏮</h1>
+            <p>为您的宝宝取个美好的名字</p>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>基本信息</h2>
+                <form id="nameForm">
+                    <div class="form-group">
+                        <label for="surname">姓氏</label>
+                        <input type="text" id="surname" name="surname" placeholder="请输入姓氏" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>性别</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="gender" value="male" required>
+                                <span>男孩</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="gender" value="female" required>
+                                <span>女孩</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthDate">出生日期</label>
+                        <input type="date" id="birthDate" name="birthDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label>名字字数</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="wordCount" value="2" checked>
+                                <span>2个字</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="wordCount" value="3">
+                                <span>3个字</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="style">风格偏好</label>
+                        <select id="style" name="style">
+                            <option value="traditional">传统典雅</option>
+                            <option value="modern">现代时尚</option>
+                            <option value="literary">文艺清新</option>
+                            <option value="strong">阳刚大气</option>
+                            <option value="gentle">温婉柔美</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="generate-btn">开始取名</button>
+                </form>
+            </section>
+
+            <section id="results" class="results-section" style="display: none;">
+                <h2>推荐名字</h2>
+                <div id="namesList" class="names-list"></div>
+                <button id="generateMore" class="generate-btn">再生成一批</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2024 中文取名神器 | 祝宝宝健康成长</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
